@@ -69,5 +69,10 @@ os.uptime()<br>
 ***
 
 5. event
+// 初始化：<br>
+const EventEmitter = require('events')<br>
+class MyEmitter extends EventEmitter {} <br>
+const myEmitter = new MyEmitter();<br>
+myEmitter.on('event', () => console.log('event fired!'))<br>
 
 ***
