@@ -31,10 +31,19 @@ os.uptime()<br>
 
 ***
 4. fs<br>
-// 创建空文件夹：<br>
+// 当前路径创建空文件夹test222: <br>
 `fs.mkdir(path.join(__dirname, '/test222'), error => {
     if (error) throw error;
     console.log('Folder created...');
+})`
+
+// 创建文件并写入内容
+`fs.writeFile(
+    path.join(__dirname, '/test','hello.txt'),
+    'hello world\n',
+    error => { 
+        if (error) throw error;
+        console.log('File written to...');
 })`
 
 ***
