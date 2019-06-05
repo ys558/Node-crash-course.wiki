@@ -35,9 +35,9 @@ os.uptime()<br>
 `fs.mkdir(path.join(__dirname, '/test222'), error => {
     if (error) throw error;
     console.log('Folder created...');
-})`
+})`<br>
 
-// 创建文件并写入内容
+// 当前路径添加test文件夹，并创建文件hello.txt，并写入内容<br>
 `fs.writeFile(
     path.join(__dirname, '/test','hello.txt'),
     'hello world\n',
@@ -45,6 +45,7 @@ os.uptime()<br>
         if (error) throw error;
         console.log('File written to...');
 })`
+
 
 ***
 
