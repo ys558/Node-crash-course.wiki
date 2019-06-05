@@ -70,9 +70,22 @@ os.uptime()<br>
 
 5. event
 // 初始化：<br>
-const EventEmitter = require('events')<br>
-class MyEmitter extends EventEmitter {} <br>
-const myEmitter = new MyEmitter();<br>
-myEmitter.on('event', () => console.log('event fired!'))<br>
+`const EventEmitter = require('events')`<br>
+`class MyEmitter extends EventEmitter {}` <br>
+`const myEmitter = new MyEmitter();`<br>
+`myEmitter.on('event', () => console.log('event fired!'))`<br>
+
+// 一个文件logger.js中：
+`class Logger extends EventEmitter {
+    log(msg) {
+        this.emit('message', { 
+            id: uuid.v4(), 
+            msg: msg
+        })
+    }
+}
+`
+
+
 
 ***
