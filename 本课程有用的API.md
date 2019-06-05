@@ -74,7 +74,6 @@ os.uptime()<br>
 `class MyEmitter extends EventEmitter {}` <br>
 `const myEmitter = new MyEmitter();`<br>
 `myEmitter.on('event', () => console.log('event fired!'))`<br>
-
 // 创建一个文件logger.js：<br>
 `const EventEmitter = require('events')`<br>
 `const uuid = require('uuid')`<br>
