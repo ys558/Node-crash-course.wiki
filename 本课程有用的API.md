@@ -68,14 +68,16 @@ os.uptime()<br>
 
 ***
 
-5. event
-// 初始化：<br>
+5. event, 事件监听器<br>
+// 初始化和简易示例：<br>
 `const EventEmitter = require('events')`<br>
 `class MyEmitter extends EventEmitter {}` <br>
 `const myEmitter = new MyEmitter();`<br>
 `myEmitter.on('event', () => console.log('event fired!'))`<br>
 
-// 一个文件logger.js中：
+// 创建一个文件logger.js：<br>
+`const EventEmitter = require('events')`<br>
+`const uuid = require('uuid')`<br>
 `class Logger extends EventEmitter {
     log(msg) {
         this.emit('message', { 
@@ -84,8 +86,21 @@ os.uptime()<br>
         })
     }
 }
-`
-
+`<br>
+`module.exports = Logger;`<br>
+// 创建另一个文件index.js<br>
+`const Logger = require('./logger')`
+`const logger = new Logger()`
+// // 监听logger.js传来的事件<br>
+`logger.on('message', data => console.log('Called Listener:', data))`<br>
+// // 执行logger.js中的函数，将msg传给logger函数<br>
+logger.log('hello world')
+logger.log('Hi')
+logger.log('Hello')`
+// // 输出：<br>
+// // Called Listener: { id: '68d7c334-fabc-4d9c-bebb-760fafe4cf53', msg: 'hello world' }<br>
+// // Called Listener: { id: '63d5b7b0-91a1-4485-b6d7-920fcb637823', msg: 'Hi' }<br>
+// // Called Listener: { id: '081b07f7-b908-481a-8d3b-25378a48deff', msg: 'Hello' }<br>
 
 
 ***
