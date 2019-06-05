@@ -61,6 +61,15 @@ os.uptime()<br>
     console.log(data);
 })`<br>
 
+// 重命名文件，第一个参数是原来的文件名，第二个是新的文件名<br>
+`fs.rename(
+    path.join(__dirname, '/test', 'hello.txt'), 
+    path.join(__dirname, '/test', 'helloworld.txt'), 
+    (error)=>{
+        if (error) throw error;
+        console.log('File renamed ...');
+})`<br>
+
 ***
 
 5. event
