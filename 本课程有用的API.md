@@ -13,3 +13,5 @@ myUrl.href // 显示完整URL名字<br>
 myUrl.href.toString() // 同上<br>
 myUrl.host // 根域名，包括端口，mywebsite.com:8080<br>
 myUrl.hostname // 根域名,不包括端口，mywebsite.com<br>
+myUrl.pathname // url中最后那个文件名，/hello.html<br>
+myUrl.search // ?后面的拼接queryParameter
