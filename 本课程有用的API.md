@@ -110,7 +110,7 @@ logger.log('Hello')`
     res.end()
 })
 .listen(5000, ()=> console.log('server running...'))`<br>
-// 其余详细见代码<br>
+// 其余详细见代码index.js<br>
 const PORT = process.env.PORT || 5000;
 server.listen(PORT, ()=>{
     console.log(`server running on port ${PORT}`)
