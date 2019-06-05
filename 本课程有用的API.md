@@ -20,3 +20,20 @@ myUrl.searchParams.append('abc','123') // 在原有url上继续拼接query参数
 myUrl.searchParams.forEach((value, name) => console.log(`${name}:${value}`)) // 把后面的query参数循环解析出来<br>
 
 ***
+3. os<br>
+os.platform() // 所处的操作系统平台<br>
+os.arch() // cpu位数<br>
+os.cpus() // 各个CPU的状况<br>
+os.freemen() // 剩余存储空间<br>
+os.totalmen() // 存储总空间<br>
+os.homedir() // 家目录<br>
+os.uptime()<br>
+
+***
+4. fs
+
+***
+
+5. event
+
+***
