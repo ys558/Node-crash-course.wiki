@@ -44,7 +44,7 @@ os.uptime()<br>
     error => { 
         if (error) throw error;
         console.log('File written to...');
-})`
+})`<br>
 
 // 继续上面的内容，append and write 在原文件添加内容<br>
 `fs.appendFile(
@@ -53,13 +53,13 @@ os.uptime()<br>
     error => {
         if (error) throw error;
         console.log('File append to...');
-})`
+})`<br>
 
 // 读取文件：<br>
 `fs.readFile(path.join(__dirname, '/test', 'hello.txt'), 'utf8',(error, data) => {
     if (error) throw error;
     console.log(data);
-})`
+})`<br>
 
 ***
 
