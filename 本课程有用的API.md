@@ -36,7 +36,6 @@ os.uptime()<br>
     if (error) throw error;
     console.log('Folder created...');
 })`<br>
-
 // 当前路径添加test文件夹，并创建文件hello.txt，并写入内容<br>
 `fs.writeFile(
     path.join(__dirname, '/test','hello.txt'),
@@ -45,7 +44,6 @@ os.uptime()<br>
         if (error) throw error;
         console.log('File written to...');
 })`<br>
-
 // 继续上面的内容，append and write 在原文件添加内容<br>
 `fs.appendFile(
     path.join(__dirname, '/test', 'hello.txt'),
@@ -54,13 +52,11 @@ os.uptime()<br>
         if (error) throw error;
         console.log('File append to...');
 })`<br>
-
 // 读取文件：<br>
 `fs.readFile(path.join(__dirname, '/test', 'hello.txt'), 'utf8',(error, data) => {
     if (error) throw error;
     console.log(data);
 })`<br>
-
 // 重命名文件，第一个参数是原来的文件名，第二个是新的文件名<br>
 `fs.rename(
     path.join(__dirname, '/test', 'hello.txt'), 
