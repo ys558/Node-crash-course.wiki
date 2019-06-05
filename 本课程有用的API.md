@@ -30,7 +30,12 @@ os.homedir() // 家目录<br>
 os.uptime()<br>
 
 ***
-4. fs
+4. fs<br>
+// 创建空文件夹：
+fs.mkdir(path.join(__dirname, '/test222'), {}, error => { 
+    if (error) throw error;
+    console.log('Folder created...');
+})
 
 ***
 
