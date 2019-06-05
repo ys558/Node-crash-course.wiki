@@ -103,9 +103,8 @@ logger.log('Hello')`
 
 
 ***
-6. HTTP
-`http.createServer((req, res) => {<br>
-    // write response<br>
+6. HTTP<br>
+`http.createServer((req, res) => {
     res.write('hello world')
     res.end()
 })
