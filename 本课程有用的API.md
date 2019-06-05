@@ -103,3 +103,10 @@ logger.log('Hello')`
 
 
 ***
+6. HTTP
+`http.createServer((req, res) => {<br>
+    // write response<br>
+    res.write('hello world')
+    res.end()
+})
+.listen(5000, ()=> console.log('server running...'))`
