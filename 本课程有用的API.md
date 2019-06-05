@@ -104,8 +104,14 @@ logger.log('Hello')`
 
 ***
 6. HTTP<br>
+// 创建服务：
 `http.createServer((req, res) => {
     res.write('hello world')
     res.end()
 })
-.listen(5000, ()=> console.log('server running...'))`
+.listen(5000, ()=> console.log('server running...'))`<br>
+// 其余详细见代码<br>
+const PORT = process.env.PORT || 5000;
+server.listen(PORT, ()=>{
+    console.log(`server running on port ${PORT}`)
+})
