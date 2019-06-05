@@ -16,7 +16,7 @@ myUrl.hostname // 根域名,不包括端口，mywebsite.com<br>
 myUrl.pathname // url中最后那个文件名，/hello.html<br>
 myUrl.search // ?后面的拼接queryParameter，?id=100&status=active<br>
 myUrl.searchParams // 把后面的参数格式化，URLSearchParams { 'id' => '100', 'status' => 'active' }<br>
-myUrl.searchParams.append('abc','123') // 在原有url上继续拼接query参数，http://mywebsite.com:8080/hello.html?id=100&status=active&abc=123<br>
+myUrl.searchParams.append('abc','123') // 在原有url上继续拼接query参数，'http://mywebsite.com:8080/hello.html?id=100&status=active&abc=123'<br>
 myUrl.searchParams.forEach((value, name) => console.log(`${name}:${value}`)) // 把后面的query参数循环解析出来<br>
 
 ***
